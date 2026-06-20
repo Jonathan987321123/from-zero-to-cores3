@@ -8,6 +8,11 @@ This repository records my journey from a complete beginner to someone who can b
 - Read the story first: [article.md](article.md)
 - 先看正文故事：[article.md](article.md)
 
+## Navigation / 导航
+
+- [article.md](article.md) - main bilingual story / 双语正文故事
+- [records/README.md](records/README.md) - chronological stage index / 阶段索引
+
 ## What this repo is for / 这个仓库用来做什么
 
 - A bilingual learning story / 双语学习故事

@@ -1,5 +1,14 @@
 # From Zero to M5Stack CoreS3 / 从零到 M5Stack CoreS3
 
+If you look at the final result first, this may look like a simple project story.
+如果先看结果，这似乎只是一个普通的项目故事。
+
+But for me, it started with confusion, tiny wins, repeated failures, and the decision to keep going.
+但对我来说，它开始于迷茫、一次次很小的成功、反复的失败，以及继续往前走的决定。
+
+This is the story of how a beginner moved step by step from UIFlow2 to Arduino, then to ESP-IDF, and slowly turned a small device into a real learning path.
+这是一个小白一步一步从 UIFlow2 走到 Arduino，再走到 ESP-IDF，慢慢把一个小设备变成真实学习路径的故事。
+
 ## English
 
 I did not start as someone who could program.
@@ -56,6 +65,12 @@ I am still on that path.
 
 This repository will keep growing with code, notes, and stage summaries. Over time, it will become a clearer map of how a beginner can move toward real embedded development and practical device projects.
 
+If you are also starting from zero, I hope this story gives you one clear message: you do not need to know everything before you begin.
+如果你也是从零开始，我希望这个故事能告诉你一件事：你不需要什么都懂了以后才开始。
+
+You only need one small step, then another.
+你只需要先走出一小步，然后再走下一步。
+
 ## 中文
 
 我一开始并不是会编程的人。
@@ -111,3 +126,7 @@ Arduino 代表了我学习上的一次更大转折。
 我也仍然走在这条路上。
 
 这个仓库会继续加入代码、笔记和阶段总结。慢慢地，它会变成一张更清晰的地图，记录一个小白怎样走向真正的嵌入式开发和实用设备项目。
+
+如果你也是从零开始，我希望这个故事能告诉你一件事：你不需要什么都懂了以后才开始。
+
+你只需要先走出一小步，然后再走下一步。
